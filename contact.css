@@ -1,0 +1,142 @@
+/* =========================
+   CONTACT PAGE STYLES
+========================= */
+
+.contact-container {
+    padding: 60px 10%;
+    background: #e8631c;
+    text-align: center;
+}
+
+.contact-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.contact-container p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Layout for form + info */
+.contact-main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* Contact Form */
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff4d6d;
+    box-shadow: 0 0 5px rgba(255, 77, 109, 0.3);
+}
+
+.contact-form button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #ff4d6d;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #e63e5a;
+}
+
+/* Contact Info */
+.contact-info {
+    flex: 1;
+    min-width: 280px;
+    text-align: left;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h2 {
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.contact-info p {
+    margin: 12px 0;
+    font-size: 1rem;
+    color: #555;
+}
+
+.contact-info i {
+    margin-right: 10px;
+    color: #ff4d6d;
+}
+
+/* Social Icons */
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 5px;
+    font-size: 1.3rem;
+    color: #555;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ff4d6d;
+}
+
+/* Map Styling */
+.map iframe {
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-main {
+        flex-direction: column;
+    }
+
+    .contact-form,
+    .contact-info {
+        width: 100%;
+    }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dance Styles</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #e8631c;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    .dance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .dance-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      text-align: center;
+    }
+
+    .dance-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .dance-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    .dance-card h3 {
+      margin-bottom: 0.5rem;
+      color: #e8631c;
+    }
+
+    footer {
+      text-align: center;
+      background: #222;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Dance Styles</h1>
+    <p>Explore the different dance forms we teach</p>
+  </header>
+
+  <div class="container">
+    <div class="dance-grid">
+      <div class="dance-card">
+        <img src="https://source.unsplash.com/400x300/?ballet,dance" alt="Ballet">
+        <h3>Ballet</h3>
+        <p>A classical dance form known for its grace, precision, and expressive movements.</p>
+      </div>
+
+      <div class="dance-card">
+        <img src="https://source.unsplash.com/400x300/?hiphop,dance" alt="Hip Hop">
+        <h3>Hip-Hop</h3>
+        <p>A street-style dance form full of energy, freestyle, and unique moves.</p>
+      </div>
+
+      <div class="dance-card">
+        <img src="https://source.unsplash.com/400x300/?salsa,dance" alt="Salsa">
+        <h3>Salsa</h3>
+        <p>A lively Latin American dance full of rhythm, passion, and footwork.</p>
+      </div>
+
+      <div class="dance-card">
+        <img src="https://source.unsplash.com/400x300/?kathak,dance" alt="Kathak">
+        <h3>Kathak</h3>
+        <p>A classical Indian dance form, known for storytelling through graceful moves.</p>
+      </div>
+
+      <div class="dance-card">
+        <img src="https://source.unsplash.com/400x300/?contemporary,dance" alt="Contemporary">
+        <h3>Contemporary</h3>
+        <p>Expressive dance style blending modern, ballet, and lyrical movements.</p>
+      </div>
+
+      <div class="dance-card">
+        <img src="https://source.unsplash.com/400x300/?breakdance,dance" alt="Breakdance">
+        <h3>Breakdance</h3>
+        <p>A highly energetic and acrobatic street dance style with powerful moves.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Dance Academy | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
